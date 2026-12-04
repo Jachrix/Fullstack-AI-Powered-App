@@ -19,9 +19,13 @@ function App() {
   }, []);
 
   return (
-    <div>
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
       <h1>Welcome to the Client App</h1>
-      {message ? <p>{message}</p> : <p>Loading message...</p>}
+      {message ? (
+        <p className="font-bold">{message}</p>
+      ) : (
+        <p>Loading message...</p>
+      )}
     </div>
   );
 }
