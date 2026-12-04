@@ -30,7 +30,7 @@ function App() {
                      onClick={() => console.log('Button clicked!')}
                      className="bg-blue-600 text-white hover:bg-blue-700"
                   >
-                     click me
+                     click me!
                   </Button>
                </>
             ) : (
